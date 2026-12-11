@@ -14,13 +14,15 @@ python3 main.py
 
 The program writes one short letter to `/output/entry.txt`:
 
-> Hey friend,
+> Hey,
 >
-> I know how that $400 feels. Tuesday you bought a coin you'd never heard of because three guys in the group chat swore it was going to 10x. By Friday it was down 70%, and you're refreshing the chart like it'll apologise.
+> Don't tell me how much. I know that silence — refreshing a number that won't apologise.
 >
-> Here's the one thing worth keeping: never buy a coin you can't explain in one sentence to someone who doesn't care. If you can't, you're not investing — you're following.
+> Last March I sent $260 to an address copied from an old chat. One letter wrong. It confirmed in eleven seconds, gone to a stranger who will never know my name.
 >
-> You didn't lose your judgement. You just lent it out for an afternoon. Take it back. We'll laugh about this one day.
+> My one rule since: before I press send, I read the last four characters out loud. Slow isn't scared. Slow is how the money stays yours.
+>
+> You're not behind. You're early in the expensive part everyone skips in their stories. Keep the receipt — tuition, not a verdict. Next time, we check it together, character by character.
 >
 > — Your friend
 

@@ -28,6 +28,9 @@ been there):
 - C5 one short self-contained read: silence, confession, rule,
   reframe, and an ending that ties back to the rule.
 - Length: 594 characters, 600 bytes, inside the 1-700 gate.
+  Gate §13 (blind judges): clear wins over the final-board letter
+  anchors in two sessions; over v1 itself, clear in session 1
+  (candidate B) and a close win for this hybrid in session 3.
 
 Stdlib only. No network, no fonts, no third-party packages: the
 grade run is a bare Python 3.13 image.
